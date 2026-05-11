@@ -2,50 +2,180 @@
 
 ## 📌 Project Overview
 
-This project focuses on analyzing Uber ride request data to identify patterns in demand and supply, detect key operational issues such as ride cancellations and unavailability of cars, and derive actionable business insights. The analysis was performed using a combination of Excel for data cleaning, Python (Pandas, Matplotlib, Seaborn) for exploratory data analysis, and MySQL for structured querying and insights generation.
+The Uber Demand-Supply Analysis project focuses on identifying demand-supply gaps in Uber ride requests by analyzing booking patterns, cancellations, and driver availability. The objective is to understand when and where supply shortages occur and provide actionable business recommendations to improve customer satisfaction and operational efficiency.
 
-## 🎯 Objective
+This project helps uncover key issues such as high cancellation rates, “No Cars Available” scenarios, peak demand hours, and differences between airport and city pickup requests.
 
-The primary objective of this project is to understand:
+---
 
-* When and where ride demand is highest
-* The major causes of trip cancellations
-* Time periods with high “No Cars Available” scenarios
-* Supply-demand gaps in different locations and time slots
+## 🎯 Business Objective
 
-## 🛠️ Tools & Technologies
+The primary goal of this project is to analyze Uber ride request data and identify the major causes of unmet customer demand.
 
-* **Excel** – Data cleaning and preprocessing
-* **Python (Pandas, NumPy, Matplotlib, Seaborn)** – Data analysis and visualization
-* **MySQL** – Data querying and business insights extraction
+### Key Questions Answered:
 
-## 🔍 Key Analysis Performed
+* At what time of day do most ride requests occur?
+* During which hours are cancellations highest?
+* When do users face “No Cars Available” most frequently?
+* Which pickup point (Airport or City) has higher demand gaps?
+* How can Uber improve driver allocation and reduce failed bookings?
 
-* Data cleaning and preprocessing (handling missing values, formatting timestamps)
-* Feature engineering (extracting hour and time slots)
-* Univariate, bivariate, and multivariate analysis
-* SQL-based aggregation and filtering for business insights
+---
 
-## 📊 Key Insights
+## 🛠 Tools & Technologies Used
 
-* Peak demand occurs during morning and evening hours
-* High cancellations are observed during specific time slots due to driver unavailability
-* “No Cars Available” cases are more frequent during high-demand periods
-* Airport pickup points show different demand patterns compared to city locations
+### Programming & Analysis
+
+* Python
+* Jupyter Notebook
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+
+### Database & Querying
+
+* MySQL
+
+### Supporting Tools
+
+* Microsoft Excel
+* GitHub
+
+---
+
+## 📂 Dataset Information
+
+The dataset contains Uber ride request details including:
+
+* Request ID
+* Pickup Point
+* Driver ID
+* Status
+* Request Timestamp
+* Drop Timestamp
+
+### Ride Status Categories:
+
+* Trip Completed
+* Cancelled
+* No Cars Available
+
+---
+
+## 🔄 Data Preprocessing
+
+The following preprocessing steps were performed:
+
+* Removed duplicate records
+* Converted timestamp columns into datetime format
+* Extracted request hour from timestamps
+* Created custom time slots:
+
+  * Late Night
+  * Early Morning
+  * Day
+  * Evening
+  * Night
+* Checked and handled missing values
+
+---
+
+## 📊 Exploratory Data Analysis (EDA)
+
+### Univariate Analysis
+
+* Ride Status Distribution
+* Requests by Hour
+* Requests by Time Slot
+
+### Bivariate Analysis
+
+* Status vs Time Slot
+* Pickup Point vs Status
+* Hour vs Status
+
+### Multivariate Analysis
+
+* Time Slot vs Status (Stacked Bar Analysis)
+
+### Heatmap Analysis
+
+* Hour vs Ride Status Heatmap
+
+---
+
+## 🗄 SQL Analysis
+
+SQL was used to perform structured analysis such as:
+
+* Total ride requests by hour
+* Cancellation trends by hour
+* “No Cars Available” trends
+* Pickup point demand comparison
+* Time slot-wise demand and supply gaps
+* Airport vs City performance analysis
+
+---
+
+## 📈 Key Insights
+
+### 1. Peak Demand Hours
+
+Ride requests were highest during early morning and evening hours, indicating office commute rush.
+
+### 2. High Cancellation Periods
+
+Cancellation rates were significantly higher during peak office hours due to driver unavailability.
+
+### 3. No Cars Available
+
+Airport pickup requests showed a high number of “No Cars Available” cases, especially during late-night and early morning hours.
+
+### 4. Supply-Demand Gap
+
+The major gap occurred when customer demand increased faster than driver availability.
+
+---
 
 ## 💡 Business Recommendations
 
-* Increase driver availability during peak hours
-* Provide incentives to drivers for high-demand time slots
-* Improve ride allocation strategies to reduce cancellations
-* Balance supply across airport and city locations
+* Improve driver allocation during peak hours
+* Increase driver availability near airport locations
+* Introduce incentive-based driver scheduling
+* Predict demand using historical ride patterns
+* Reduce cancellations through better driver assignment strategies
 
-## 📁 Project Files
+---
 
-* `data.csv` – Raw dataset
-* `analysis.ipynb` – Python analysis and visualizations
-* `uber_analysis.sql` – SQL queries for insights
+## 🚀 Project Outcome
+
+This project demonstrates practical skills in:
+
+* Data Cleaning
+* Feature Engineering
+* Exploratory Data Analysis
+* SQL Query Writing
+* Data Visualization
+* Business Insight Generation
+* End-to-End Data Analytics Workflow
+
+It reflects a strong understanding of solving real-world business problems using data analytics.
+
+---
+
+## 🔗 GitHub Repository
+
+This repository contains:
+
+* Jupyter Notebook (.ipynb)
+* SQL Query File (.sql)
+* Dataset (.csv / Excel)
+* README Documentation
+
+---
 
 ## 👩‍💻 Author
 
-Akshitha Elukapalli
+**Akshitha Elukapalli**
+
